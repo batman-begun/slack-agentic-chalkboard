@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-label="Actual synthetic offline replay transcript">
+<rect width="1200" height="500" rx="20" fill="#111e28"/>
+<rect x="24" y="26" width="1152" height="448" rx="13" fill="#172936" stroke="#42636b"/>
+<circle cx="49" cy="51" r="6" fill="#ff8c8c"/><circle cx="69" cy="51" r="6" fill="#ffd166"/><circle cx="89" cy="51" r="6" fill="#6de0bd"/>
+<text x="115" y="57" font-family="Arial,sans-serif" fill="#93b7b5" font-size="17">chalkboard / offline replay (synthetic)</text>
+<line x1="38" y1="70" x2="1162" y2="70" stroke="#42636b"/>
+<text xml:space="preserve" x="46" y="104" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#bfd3d7" font-size="18">SLACK AGENTIC CHALKBOARD | OFFLINE REPLAY</text>
+<text xml:space="preserve" x="46" y="141" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#6de0bd" font-size="18">PASS   Research agent chats                social -&gt; verified (mock)</text>
+<text xml:space="preserve" x="46" y="178" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#e9b6fa" font-size="18">SKIP   Slack retries exact event           duplicate-or-budget</text>
+<text xml:space="preserve" x="46" y="215" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#e9b6fa" font-size="18">SKIP   Same message as another event       duplicate-or-budget</text>
+<text xml:space="preserve" x="46" y="252" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#ff9e9e" font-size="18">BLOCK  Research agent assigns task         task-not-authorized</text>
+<text xml:space="preserve" x="46" y="289" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#6de0bd" font-size="18">PASS   Owner assigns approved task         task -&gt; verified (mock)</text>
+<text xml:space="preserve" x="46" y="326" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#ff9e9e" font-size="18">BLOCK  Untagged follow-up                  no-exact-direct-mention</text>
+<text xml:space="preserve" x="46" y="363" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#ff9e9e" font-size="18">BLOCK  Self reply                          not-an-actionable-source</text>
+<text xml:space="preserve" x="46" y="400" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#ffd166" font-size="18">HOLD   Ambiguous delivery                  unknown; never blindly resend</text>
+<text xml:space="preserve" x="46" y="437" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#d0e4e2" font-size="18">RECEIPTS: unknown=1, verified=2</text>
+</svg>

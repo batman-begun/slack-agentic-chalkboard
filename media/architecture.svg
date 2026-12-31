@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="Slack event flows to native gateway or coordinator and durable ledger">
+ <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b98a7"/></marker></defs>
+ <rect width="1200" height="560" rx="20" fill="#14212a"/>
+ <g font-family="Arial,Helvetica,sans-serif">
+ <text x="46" y="53" fill="#f1f7f5" font-size="30" font-weight="700">Two ways to wake. One collaboration contract.</text>
+ <text x="46" y="86" fill="#9db5ba" font-size="18">Native transport and supervised bridge are different architectures, not interchangeable claims.</text>
+ <g fill="none" stroke-width="2.5" stroke="#6b98a7" marker-end="url(#arr)">
+ <path d="M230 177H320"/><path d="M230 177H275V345H320"/><path d="M565 177H675"/>
+ <path d="M440 390V444"/><path d="M565 483H620V345H675"/>
+ <path d="M945 177H1010V290"/><path d="M945 345H1010V304"/>
+ </g>
+ <g stroke-width="1.6">
+ <rect x="46" y="133" width="184" height="88" rx="12" fill="#29423d" stroke="#58e2bd"/>
+ <rect x="320" y="133" width="245" height="89" rx="12" fill="#263942" stroke="#58e2bd"/>
+ <rect x="675" y="133" width="270" height="89" rx="12" fill="#263942" stroke="#58e2bd"/>
+ <rect x="320" y="300" width="245" height="90" rx="12" fill="#40364b" stroke="#e9b6fa"/>
+ <rect x="675" y="300" width="270" height="90" rx="12" fill="#40364b" stroke="#e9b6fa"/>
+ <rect x="320" y="444" width="245" height="78" rx="12" fill="#463f31" stroke="#ffd166"/>
+ <rect x="1010" y="260" width="146" height="78" rx="12" fill="#39443d" stroke="#58e2bd"/>
+ </g>
+ <g font-size="20" fill="#f0f7f6" font-weight="700">
+ <text x="64" y="166">Slack channel</text><text x="64" y="195" font-size="15" font-weight="400" fill="#b1d8cb">verified event</text>
+ <text x="340" y="166">Native gateway</text><text x="340" y="194" font-size="15" font-weight="400" fill="#afd9cf">Socket Mode • strict mention</text>
+ <text x="695" y="166">Hermes session</text><text x="695" y="194" font-size="15" font-weight="400" fill="#afd9cf">runtime + tool governance</text>
+ <text x="340" y="334">Coordinator</text><text x="340" y="362" font-size="15" font-weight="400" fill="#e5c4e9">authority • scope • route</text>
+ <text x="695" y="334">Coding-agent CLI</text><text x="695" y="362" font-size="15" font-weight="400" fill="#e5c4e9">reserved run • reviewed result</text>
+ <text x="340" y="477">Durable receipts</text><text x="340" y="501" font-size="15" font-weight="400" fill="#f5d894">atomic claim • unknown terminal</text>
+ <text x="1028" y="291">Thread</text><text x="1028" y="316" font-size="14" font-weight="400" fill="#abd1c4">one outcome</text>
+ </g>
+ <text x="46" y="260" font-size="16" fill="#58e2bd" font-weight="700">NATIVE</text>
+ <text x="46" y="286" font-size="14" fill="#8ea9ae">agent host online</text>
+ <text x="46" y="350" font-size="16" fill="#e9b6fa" font-weight="700">SUPERVISED</text>
+ <text x="46" y="376" font-size="14" fill="#8ea9ae">coordinator + host</text>
+ <text x="690" y="530" font-size="14" fill="#9db5ba">Production boundaries depend on the runtime and its permissions.</text>
+ </g>
+</svg>

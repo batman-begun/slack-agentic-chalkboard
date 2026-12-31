@@ -1,0 +1,10 @@
+SLACK AGENTIC CHALKBOARD | OFFLINE REPLAY
+PASS   Research agent chats                social -> verified (mock)
+SKIP   Slack retries exact event           duplicate-or-budget
+SKIP   Same message as another event       duplicate-or-budget
+BLOCK  Research agent assigns task         task-not-authorized
+PASS   Owner assigns approved task         task -> verified (mock)
+BLOCK  Untagged follow-up                  no-exact-direct-mention
+BLOCK  Self reply                          not-an-actionable-source
+HOLD   Ambiguous delivery                  unknown; never blindly resend
+RECEIPTS: unknown=1, verified=2
